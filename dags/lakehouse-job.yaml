@@ -24,6 +24,8 @@ spec:
     spark.hadoop.fs.s3a.connection.ssl.enabled: "false"
     spark.hadoop.fs.s3a.aws.credentials.provider: software.amazon.awssdk.auth.credentials.EnvironmentVariableCredentialsProvider
     spark.sql.shuffle.partitions: "8"
+    spark.eventLog.enabled: "true"
+    spark.eventLog.dir: s3a://spark-logs/events
   driver:
     cores: 1
     coreRequest: "500m"
